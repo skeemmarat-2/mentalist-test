@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Лабораторна робота №4 — Тест JS</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container">
+    <div class="student-badge">
+      <span class="group-tag">ТР-52</span>
+      <span>Тягун Марат Андрійович</span>
+    </div>
+    <h1 class="variant-title">ВАРІАНТ №15: КОМПЛЕКСНИЙ ТЕСТ: JS, DOM, ОБ'ЄКТИ, ФОРМИ</h1>
+  </div>
+</header>
+
+<main class="container">
+  <section id="start-screen" class="card">
+    <h2>Початок тестування</h2>
+    <p class="subtitle">Введіть дані та оберіть рівень складності (10 випадкових питань із 15).</p>
+
+    <form id="user-form" novalidate>
+      <div class="form-group">
+        <label for="userName">Ім'я та прізвище *</label>
+        <input type="text" id="userName" placeholder="Марат Тягун" required>
+        <span class="error-msg" id="nameError"></span>
+      </div>
+
+      <div class="form-group">
+        <label for="userGroup">Група *</label>
+        <input type="text" id="userGroup" placeholder="ТР-52" required>
+        <span class="error-msg" id="groupError"></span>
+      </div>
+
+      <div class="form-group">
+        <label for="difficulty">Рівень складності *</label>
+        <select id="difficulty">
+          <option value="easy">Початковий</option>
+          <option value="medium">Середній</option>
+          <option value="hard">Складний</option>
+        </select>
+      </div>
+
+      <button type="submit" class="btn btn-primary">Розпочати тест</button>
+    </form>
+
+    <div id="history-block" class="history-section hidden">
+      <div class="history-header">
+        <h3>Останні результати</h3>
+        <button type="button" id="clear-history-btn" class="btn btn-small btn-danger">Очистити</button>
+      </div>
+      <ul id="history-list" class="history-list"></ul>
+    </div>
+  </section>
+
+  <section id="quiz-screen" class="card hidden">
+    <div class="quiz-topbar">
+      <div id="current-user-info"></div>
+      <div>Питань: 10</div>
+    </div>
+
+    <form id="quiz-form">
+      <div id="questions-container"></div>
+      <button type="submit" class="btn btn-success">Завершити тест</button>
+    </form>
+  </section>
+
+  <section id="result-screen" class="card hidden">
+    <h2>Результати тестування</h2>
+    <div id="score-summary" class="score-box"></div>
+    <div id="detailed-review"></div>
+    <button type="button" id="restart-btn" class="btn btn-primary">Пройти ще раз</button>
+  </section>
+</main>
+
+<footer class="site-footer">
+  Лабораторна робота №4 • JavaScript, DOM, об'єкти, форми • 2026
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

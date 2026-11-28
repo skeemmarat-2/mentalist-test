@@ -1,0 +1,176 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #191516;
+  color: #e8e0e2;
+  margin: 0;
+}
+
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 15px;
+}
+
+.hidden {
+  display: none;
+}
+
+.site-header {
+  background-color: #120e0f;
+  border-bottom: 2px solid #c94a4a;
+  padding: 10px 0;
+}
+
+.group-tag {
+  background-color: #c94a4a;
+  color: white;
+  padding: 2px 6px;
+  font-size: 12px;
+}
+
+.card {
+  background-color: #221c1e;
+  border: 1px solid #3c2f33;
+  padding: 15px;
+  margin-top: 15px;
+}
+
+.form-group {
+  margin-bottom: 10px;
+}
+
+label {
+  display: block;
+  margin-bottom: 4px;
+  font-size: 14px;
+}
+
+input[type="text"], select, textarea {
+  width: 96%;
+  padding: 6px;
+  background-color: #151112;
+  color: white;
+  border: 1px solid #4c3b40;
+}
+
+input.blank-input {
+  width: 130px;
+  display: inline-block;
+  padding: 2px 5px;
+}
+
+.invalid {
+  border-color: red;
+}
+
+.error-msg {
+  color: #ff6b6b;
+  font-size: 12px;
+}
+
+.btn {
+  padding: 7px 14px;
+  background-color: #c94a4a;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.btn-success {
+  background-color: #2e7d46;
+  width: 100%;
+  margin-top: 10px;
+}
+
+.btn-danger {
+  background-color: #5c2226;
+}
+
+.question-card {
+  background-color: #1b1618;
+  border: 1px solid #35292d;
+  padding: 12px;
+  margin-bottom: 12px;
+}
+
+.question-header {
+  font-size: 12px;
+  color: #b5a5a9;
+  margin-bottom: 6px;
+}
+
+.code-snippet {
+  background-color: #110d0e;
+  color: #f0b6b6;
+  padding: 8px;
+  border: 1px solid #2e2326;
+  white-space: pre-wrap;
+}
+
+.option-label {
+  display: block;
+  background-color: #241d20;
+  border: 1px solid #382b2f;
+  padding: 6px;
+  margin-top: 5px;
+}
+
+.dnd-pool, .dnd-dropzone {
+  border: 1px dashed #59454b;
+  padding: 6px;
+  min-height: 45px;
+  background-color: #141011;
+  margin-bottom: 8px;
+}
+
+.dnd-item {
+  display: inline-block;
+  background-color: #b84343;
+  color: white;
+  padding: 4px 8px;
+  margin: 3px;
+  cursor: grab;
+}
+
+.score-box {
+  background-color: #2a181b;
+  border: 1px solid #9e3232;
+  padding: 10px;
+  margin-bottom: 10px;
+}
+
+.review-item {
+  padding: 8px;
+  margin-bottom: 8px;
+  border-left: 3px solid gray;
+}
+
+.correct {
+  background-color: #142419;
+  border-left-color: #34a85a;
+}
+
+.incorrect {
+  background-color: #291417;
+  border-left-color: #d94848;
+}
+
+.history-list {
+  list-style: none;
+  padding: 0;
+}
+
+.history-list li {
+  background-color: #181315;
+  border: 1px solid #2f2327;
+  padding: 6px;
+  margin-bottom: 5px;
+  font-size: 13px;
+}
+
+.site-footer {
+  text-align: center;
+  padding: 12px;
+  font-size: 12px;
+  color: #8c7a7e;
+}
